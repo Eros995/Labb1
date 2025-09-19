@@ -1,6 +1,6 @@
 ﻿// Elev: Eros Alem
-// Labb 1
 // NEU25G
+// Labb 1
 
 Console.WriteLine("Mata in en text: ");
 string input = Console.ReadLine();
